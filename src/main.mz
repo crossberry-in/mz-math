@@ -1,0 +1,21 @@
+# math — public functions are importable by consumers.
+#
+# Install once, then in any project:
+#   import math
+#   math.add(10, 20)
+#
+# Selective form:
+#   from math import add, multiply
+
+pub fn add(a, b) {
+    return a + b
+}
+
+pub fn multiply(a, b) {
+    return a * b
+}
+
+fn internal_id(n) {
+    # private helper: not exported, importers get PKG011
+    return n
+}

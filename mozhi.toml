@@ -1,0 +1,8 @@
+[package]
+name = "math"
+version = "1.0.0"
+description = "Mozhi math utilities: add, multiply"
+main = "src/main.mz"
+type = "library"
+
+[dependencies]

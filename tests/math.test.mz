@@ -1,0 +1,5 @@
+# package tests — run with: mz test
+import math
+
+assert_eq(math.add(10, 20), 30, "add works")
+assert_eq(math.multiply(5, 6), 30, "multiply works")
